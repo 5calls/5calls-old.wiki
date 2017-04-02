@@ -10,18 +10,20 @@ All features start as ideas. These ideas can come from multiple places:
 
 The point of this phase of the funnel takes in ideas and turns out feature requirements. This is achieved through discussions with project organizers, which will help flesh out the the goals for what the feature should accomplish, how it will work, and how it will fit within the existing and future product featureset. It is a *non-goal* to specify how the feature will be implemented or look, although some rough guidelines/ideas may arise and should be captured. 
 
+This discussion should result in a clear set of requirements, which should be captured in a [feature spec](https://paper.dropbox.com/doc/5-Calls-Feature-Specification-Template-rVpWvQMHYMzCeZ764Att3). Make a copy of the template and record the discussion in this document. We don't care what tools you use to collaborate on the document, so long as it can be collaborated on by you and the project team members. Dropbox Paper or Google Documents are both fine choices.
+
 A feature will only enter the next phase of the funnel once the following is true:
-- [ ] A feature spec document (insert link to template) has been created and filled out
+- [ ] A [feature spec](https://paper.dropbox.com/doc/5-Calls-Feature-Specification-Template-rVpWvQMHYMzCeZ764Att3) has been created and filled out
 - [ ] The feature has been reviewed and prioritized by project organizers
 - [ ] Project organizers have approved and marked ready for comment.
 
 It's possible for an idea to be great and in line with what we want to do, but not something we'll work on in the short term. In which case, it will remain in this phase, and be moved along when the team is ready for it.
 
 ## Commentary
-Once an feature idea has been approved, feature spec will be posted in the #feature-rfc channel on slack. From there, the team will start reviewing and commenting on the proposed feature. There are two main goals of this process:
+Once an feature idea has been approved, feature spec will be posted in the [#feature-rfc](https://5calls.slack.com/messages/C4T7SUDPD/) channel on slack. From there, the team will start reviewing and commenting on the proposed feature. There are two main goals of this process:
 1. Fully specify how the feature will be implemented and integrated with the existing product.
 2. Find an owner for the feature.
-The owner will be responsible for driving the feature through this commentary period. All discussion should take place on slack, either in the #feature-rfc channel or in a separate channel dedicated to the discussion, with results and decisions being recorded in the feature spec document. The completed feature spec should include:
+The owner will be responsible for driving the feature through this commentary period. All discussion should take place on slack, either in the [#feature-rfc](https://5calls.slack.com/messages/C4T7SUDPD/) channel or in a separate channel dedicated to the discussion, with results and decisions being recorded in the feature spec document. The completed feature spec should include:
 - [ ] List of systems which will be modified and details of those proposed modifications
 - [ ] Task breakdown and proposal for who will be working on what.
 
