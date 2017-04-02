@@ -27,9 +27,9 @@ The owner will be responsible for driving the feature through this commentary pe
 - [ ] List of systems which will be modified and details of those proposed modifications
 - [ ] Task breakdown and proposal for who will be working on what.
 
-When the owner thinks that the kinks have been ironed out and is ready to start implementing the feature, they should request a final review by a project organizer and then it can move into implementation. At this point, if not already, a Github issue should be created for the feature and it added to our [waffle board](https://waffle.io/5calls/5calls), in the "Ready" column. 
+When the owner thinks that the kinks have been ironed out and is ready to start implementing the feature, they should request a final review by a project organizer and then it can move into implementation. At this point, if not already, a Github issue should be created for the feature and added to our [waffle board](https://waffle.io/5calls/5calls), in the "Ready" column. 
 
 ## Implementation
-When a feature is ready for implementation, the owner should create an issue in the 5calls Github repo for the feature, linking to the feature spec. If the feature is complex enough that multiple people will be working on it or the work is broken down into several large chunks of work (multiple PRs are expected), then the owner should create multiple issues for each part of the work. 
+When a feature is ready for implementation, the owner should create an issue for the feature (if one doesn't already exist), linking to the feature spec. If the feature is complex enough that multiple people will be working on it or the work will be broken down into several separate pieces of work (multiple PRs are expected), then the owner should create multiple issues for each part of the work. 
 
-Once issues have been created, the development can begin. We follow a standard development process, where features ready for review should be submitted as a PR in the repo. For more details, see our [Contributor Guidelines](../../blob/master/README.md#Contributor_Guidelines).
+Once issues have been created, the development process can begin. Our development process is outlined in our [Contributor Guidelines](/5calls/5calls/blob/master/README.md#Contributor_Guidelines) document.
