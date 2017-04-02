@@ -67,6 +67,8 @@ Frontend
   - Show how your representative voted on this issue (if it got there)
   - Show “tracker” details, where it ended in the bill process
 
+- Custom markup in scripts
+  - Use markdown to include links and formatting for script text.
 
 - Add an open-ended issue to the issue list where users can enter their own data
   - https://github.com/5calls/5calls/issues/89
