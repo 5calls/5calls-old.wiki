@@ -20,14 +20,14 @@ A feature will only enter the next phase of the funnel once the following is tru
 It's possible for an idea to be great and in line with what we want to do, but not something we'll work on in the short term. In which case, it will remain in this phase, and be moved along when the team is ready for it.
 
 ## Commentary
-Once an feature idea has been approved, feature spec will be posted in the [#feature-rfc](https://5calls.slack.com/messages/C4T7SUDPD/) channel on slack. From there, the team will start reviewing and commenting on the proposed feature. There are two main goals of this process:
+Once a feature idea has been approved, feature spec will be posted in the [#feature-rfc](https://5calls.slack.com/messages/C4T7SUDPD/) channel on slack. From there, the team will start reviewing and commenting on the proposed feature. There are two main goals of this process:
 1. Fully specify how the feature will be implemented and integrated with the existing product.
 2. Find an owner for the feature.
-The owner will be responsible for driving the feature through this commentary period. All discussion should take place on slack, either in the [#feature-rfc](https://5calls.slack.com/messages/C4T7SUDPD/) channel or in a separate channel dedicated to the discussion, with results and decisions being recorded in the feature spec document. The completed feature spec should include:
+The owner will be responsible for driving the feature through this commentary period. Discussion on the feature can take place in slack or on a Github issue for the feature. Results and decisions should be recorded in the feature spec document. The completed feature spec should include:
 - [ ] List of systems which will be modified and details of those proposed modifications
 - [ ] Task breakdown and proposal for who will be working on what.
 
-When the owner thinks that the kinks have been ironed out and is ready to start implementing the feature, they should request a final review by a project organizer and then it can move into implementation.
+When the owner thinks that the kinks have been ironed out and is ready to start implementing the feature, they should request a final review by a project organizer and then it can move into implementation. At this point, if not already, a Github issue should be created for the feature and it added to our [waffle board](https://waffle.io/5calls/5calls), in the "Ready" column. 
 
 ## Implementation
 When a feature is ready for implementation, the owner should create an issue in the 5calls Github repo for the feature, linking to the feature spec. If the feature is complex enough that multiple people will be working on it or the work is broken down into several large chunks of work (multiple PRs are expected), then the owner should create multiple issues for each part of the work. 
