@@ -11,11 +11,19 @@ All features start as ideas. These ideas can come from multiple places:
 The point of this phase of the funnel takes in ideas and turns out feature requirements. This is achieved through discussions with project organizers, which will help flesh out the the goals for what the feature should accomplish, how it will work, and how it will fit within the existing and future product featureset. It is a *non-goal* to specify how the feature will be implemented or look, although some rough guidelines/ideas may arise and should be captured. 
 
 A feature will only enter the next phase of the funnel once the following is true:
-[ ] A feature spec document has been created and filled out
-[ ] The feature has been reviewed and prioritized by project organizers
-[ ] Project organizers have approved and marked ready for comment.
+- [ ] A feature spec document (insert link to template) has been created and filled out
+- [ ] The feature has been reviewed and prioritized by project organizers
+- [ ] Project organizers have approved and marked ready for comment.
 
 It's possible for an idea to be great and in line with what we want to do, but not something we'll work on in the short term. In which case, it will remain in this phase, and be moved along when the team is ready for it.
 
 ## Commentary
-Once an idea 
+Once an feature idea has been approved, feature spec will be posted in the #feature-rfc channel on slack. From there, the team will start reviewing and commenting on the proposed feature. There are two main goals of this process:
+1. Fully specify how the feature will be implemented and integrated with the existing product.
+2. Find an owner for the feature.
+The owner will be responsible for driving the feature through this commentary period. All discussion should take place on #slack, with results and decisions being recorded in the feature spec document. 
+
+When the owner thinks that the kinks have been ironed out and is ready to start implementing the feature, they should request a final review by a project organizer and then it can move into implementation.
+
+## Implementation
+When a feature is ready for implementation, the following 
