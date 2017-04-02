@@ -21,9 +21,13 @@ It's possible for an idea to be great and in line with what we want to do, but n
 Once an feature idea has been approved, feature spec will be posted in the #feature-rfc channel on slack. From there, the team will start reviewing and commenting on the proposed feature. There are two main goals of this process:
 1. Fully specify how the feature will be implemented and integrated with the existing product.
 2. Find an owner for the feature.
-The owner will be responsible for driving the feature through this commentary period. All discussion should take place on #slack, with results and decisions being recorded in the feature spec document. 
+The owner will be responsible for driving the feature through this commentary period. All discussion should take place on slack, either in the #feature-rfc channel or in a separate channel dedicated to the discussion, with results and decisions being recorded in the feature spec document. The completed feature spec should include:
+- [ ] List of systems which will be modified and details of those proposed modifications
+- [ ] Task breakdown and proposal for who will be working on what.
 
 When the owner thinks that the kinks have been ironed out and is ready to start implementing the feature, they should request a final review by a project organizer and then it can move into implementation.
 
 ## Implementation
-When a feature is ready for implementation, the following 
+When a feature is ready for implementation, the owner should create an issue in the 5calls Github repo for the feature, linking to the feature spec. If the feature is complex enough that multiple people will be working on it or the work is broken down into several large chunks of work (multiple PRs are expected), then the owner should create multiple issues for each part of the work. 
+
+Once issues have been created, the development can begin. We follow a standard development process, where features ready for review should be submitted as a PR in the repo. For more details, see our [Contributor Guidelines](../../blob/master/README.md#Contributor_Guidelines).
