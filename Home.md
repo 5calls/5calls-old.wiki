@@ -2,7 +2,7 @@ Hi! This wiki is a great way to learn about developing with the 5 Calls team and
 
 ## Getting started
 
-If you'd like to help us make better tools to connect Citizens with their representatives, read more about our [Product Development Process](https://github.com/5calls/5calls/wiki/Product-Development-Process) and our [Contributor Guidelines]().
+If you'd like to help us make better tools to connect Citizens with their representatives, read more about our [Product Development Process](https://github.com/5calls/5calls/wiki/Product-Development-Process) and our [Contributor Guidelines](/5calls/5calls/blob/master/CONTRIBUTING.md).
 
 While lots of our process is contained on github, we also communicate on our Slack channel. [Request an invite](mailto:hello@5calls.org) if you'd like to join.
 
