@@ -23,7 +23,9 @@ It's possible for an idea to be great and in line with what we want to do, but n
 Once a feature idea has been approved, feature spec will be posted in the [#feature-rfc](https://5calls.slack.com/messages/C4T7SUDPD/) channel on slack. If you're not yet on our slack, you should [request an invite](mailto:hello@5calls.org). From there, the team will start reviewing and commenting on the proposed feature. There are two main goals of this process:
 1. Fully specify how the feature will be implemented and integrated with the existing product.
 2. Find an owner for the feature.
+
 The owner will be responsible for driving the feature through this commentary period. Discussion on the feature can take place in slack or on a Github issue for the feature. Results and decisions should be recorded in the feature spec document. The completed feature spec should include:
+
 - [ ] List of systems which will be modified and details of those proposed modifications
 - [ ] Task breakdown and proposal for who will be working on what.
 
