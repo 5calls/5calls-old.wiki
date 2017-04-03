@@ -32,4 +32,4 @@ When the owner thinks that the kinks have been ironed out and is ready to start 
 ## Implementation
 When a feature is ready for implementation, the owner should create an issue for the feature (if one doesn't already exist), linking to the feature spec. If the feature is complex enough that multiple people will be working on it or the work will be broken down into several separate pieces of work (multiple PRs are expected), then the owner should create multiple issues for each part of the work. 
 
-Once issues have been created, the development process can begin. Our development process is outlined in our [Contributor Guidelines](/5calls/5calls/blob/master/README.md#Contributor_Guidelines) document.
+Once issues have been created, the development process can begin. Our development process is outlined in our [Contributor Guidelines](/5calls/5calls/blob/master/CONTRIBUTING.md) document.
