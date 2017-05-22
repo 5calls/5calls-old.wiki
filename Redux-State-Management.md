@@ -1,11 +1,39 @@
 #### 5 Calls Redux State Management (work-in-progress)
 
-State
+------------------------------------------------------
+Entities
+```
+interface IIssue {
+  id: number;
+  name: string;
+  reason: string;
+  script: string;
+  contacts?: IContact[];
+  inactive: boolean // should this be an enum (active, inactive or dead)
+}
+
+interface IContact {
+  name: string;
+  phone: string;
+  photoURL?: string;
+  party: string; // enum ???
+  state: string;
+  area?: string;
+  fieldOffices?: IFieldOffice[]
+}
+
+interface IFieldOffice {
+  city: string;
+  phone: string;
+}
+
+```
+Application State
 ```
     // remote data
-    issues: [], - the 'merged' active and more issues????? 
-    activeIssues: [],
-    moreIssues: [], - renamed inactiveIssues
+    issues: IIssue[] // the 'merged' active and more issues????? 
+    activeIssues: IIssue[],
+    moreIssues: IIssue[], // renamed inactiveIssues
     totalCalls: 0,
     splitDistrict: false, 
 
@@ -35,9 +63,9 @@ State
 Reducers
 ```
 * remoteData
-   issues: string[] 
-   activeIssues: string[]
-   inactiveIssues: string[]
+   issues: IIssue[] 
+   activeIssues: IIssue[]
+   inactiveIssues: IIssue[]
    splitDistrict: boolean 
 
 * reportData
