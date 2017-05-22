@@ -1,0 +1,84 @@
+## Legacy Choo application structure with parent/child component relationships
+
+Main Page (mainView)
+-----------------------------
+Page Left side
+```
+sidebar - container for issues
+- issues - container for issues
+-- issuesHeader - inside issues; holds issuesLocation
+---- issuesLocation - location lookup
+-- issuesList - list of issues inside issues
+---- issuesListItem
+```
+Page Right Side
+```
+content - container for right side of page
+- hypothesis - welcome/home page shown on first page load
+-- promote - twitter/facebook links and other promo material
+-- callcount - call total
+- call - container holding selected issue call-related info
+-- contact
+(-- noContact - if no contact)
+-- script - call script
+---- scriptFormat - interpolated script
+------- scriptLine - individual script lines
+-- outcomes - call buttons
+```
+More Issues Page (issuesView)
+-----------------------------
+Page Left Side
+```
+- holds sidebar with same content as on Main Page
+```
+Page Right Side
+```
+- issuesInactive - 'more issue' page - child of call
+-- issuesListInactive
+```
+Impact Page (impactView) - from Impact footer link
+-----------------------------
+Page Left Side
+```
+- holds sidebar with same content as on Main Page
+```
+Page Right Side
+```
+- impact - shows impact of calls made
+```
+Page Footer - bottom of all pages
+-----------------------------
+```
+- footer component
+```
+Other Pages
+-----------------------------
+```
+About Page (aboutView)
+- about component
+FAQ Page (faqView)
+- faq component
+Done Page (doneView) - shown when all contacts made for an issue
+- done component
+```
+Utilities
+-----------------------------
+```
+localization - i18n
+localstorage - browser local storage
+scrollIntoView - scrolls page to top
+translation - i18n
+```
+Routes
+-----------------------------
+```
+  / -> ./pages/mainView.js
+  /issue -> ./pages/mainView.js
+    :issueid -> ./pages/mainView.js
+  /done -> ./pages/doneView.js
+    :issueid -> ./pages/doneView.js
+  /about -> ./pages/aboutView.js
+  /impact -> ./pages/impactView.js
+  /more -> ./pages/issuesView.js
+  /faq -> ./pages/faqView.js
+```
