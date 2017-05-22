@@ -67,7 +67,7 @@ A few of the components have been renamed to clarify their intent.
     /remoteData
     /reportData
     /locationInfo
-  	/locationProcessing
+    /locationProcessing
     /userStats
     /callState
 
