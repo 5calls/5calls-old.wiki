@@ -4,7 +4,7 @@ This page outlines the folder, container and component structures of the legacy 
 
 Main Page (mainView)
 -----------------------------
-Page Left side
+Page Left Side
 ```
 sidebar - container for issues
 - issues - container for issues
