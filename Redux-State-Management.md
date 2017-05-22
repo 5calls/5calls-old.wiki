@@ -9,7 +9,7 @@ interface IIssue {
   reason: string;
   script: string;
   contacts?: IContact[];
-  inactive: boolean // should this be an enum (active, inactive or dead)
+  inactive: boolean // should this be an enum (active, inactive or dead)?
 }
 
 interface IContact {
@@ -27,6 +27,17 @@ interface IFieldOffice {
   phone: string;
 }
 
+interface UserStat {
+  all: string[];
+  contactedCount: number;
+  voiceMailCount: number;
+  unavailableCount: number;
+}
+
+enum LocationFetchType {
+   IP_INFO, ADDRESS, BROWSER_GEOLOCATION
+}
+
 ```
 Application State
 ```
@@ -39,23 +50,23 @@ Application State
     // manual input address
     address: string; // cachedAddress - street, city, state entered
 
-    // automatically geolocating
+    // automatic geolocation
     // There might be opportunity for consolidation of data here?????
-    geolocation: string; // cachedGeo
-    geoCacheTime: string; // cachedGeoTime
-    allowBrowserGeo: boolean; // cachedAllowBrowserGeo - overrides in 5 seconds if choice is not allowed
-    cachedCity: string; // cachedCity - set by IPinfo
+    geolocation: string; // cached
+    geoCacheTime: string; // cached
+    allowBrowserGeo: boolean; // cached - overrides in 5 seconds if choice is not allowed
+    cachedCity: string; // cached - set with ipinfo call
 
     // local user stats
-    userStats: string;  // cached localStats - list of all calls
+    userStats: UserStat[];  // cached - array of call data
 
     // view state
     askingLocation: boolean;
-    fetchingLocation: boolean; // cachedFetchingLocation,
+    fetchingLocation: boolean; // cached
     ****validatingLocation: boolean;  // receiveActiveIssues() reducer - put in location component local state???	
-    locationFetchType: enum; // cachedLocationFetchType (IP_INFO, ADDRESS, BROWSER_GEOLOCATION)
-    contactIndices: string[]; // initialized as an object in Choo app
-    completedIssues: string[]; // cached completedIssues - list of issue ids
+    locationFetchType: LocationFetchType; // cached
+    contactIndices: string[]; // contact id array
+    completedIssues: string[]; // cached - issue id array
 ```
 Reducers
 ```
