@@ -31,14 +31,13 @@ interface IFieldOffice {
 Application State
 ```
     // remote data
-    issues: IIssue[]; // the 'merged' active and more issues????? 
     activeIssues: IIssue[];
     moreIssues: IIssue[]; // renamed inactiveIssues
-    totalCalls: 0;
-    splitDistrict: false;
+    totalCalls: number;
+    splitDistrict: boolean; // logic requires full address entry (city & state not required)
 
     // manual input address
-    address: string; // cachedAddress,
+    address: string; // cachedAddress
 
     // automatically geolocating
     geolocation: string; // cachedGeo,
