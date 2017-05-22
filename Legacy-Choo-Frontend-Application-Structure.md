@@ -18,7 +18,7 @@ content - container for right side of page
 -- promote - twitter/facebook links and other promo material
 -- callcount - call total
 - call - container holding selected issue's call-related info
--- contact
+-- contact - current contact data
 (-- noContact - if no contact)
 -- script - call script
 ---- scriptFormat - interpolated script
