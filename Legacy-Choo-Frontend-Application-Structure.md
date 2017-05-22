@@ -17,7 +17,7 @@ content - container for right side of page
 - hypothesis - welcome/home page shown on first page load
 -- promote - twitter/facebook links and other promo material
 -- callcount - call total
-- call - container holding selected issue call-related info
+- call - container holding selected issue's call-related info
 -- contact
 (-- noContact - if no contact)
 -- script - call script
@@ -72,8 +72,8 @@ translation - i18n
 Routes
 -----------------------------
 ```
-  / -> ./pages/mainView.js
-  /issue -> ./pages/mainView.js
+  / -> ./pages/mainView.js (hypothesis on right side)
+  /issue -> ./pages/mainView.js (call on right side)
     :issueid -> ./pages/mainView.js
   /done -> ./pages/doneView.js
     :issueid -> ./pages/doneView.js
