@@ -1,6 +1,6 @@
 ## Component and Folder Structure
 
-Top-level folders include:
+Top-level folders organized below the `app` root folder:
 1. component - contain components, containers and pages, which are all technically React components. Subfolders are divided by pages.
 2. redux - containing redux-related state-management code. Subfolders are created to hold a reducer, action creator and action type trio.
 3. services - holds business services
@@ -8,7 +8,7 @@ Top-level folders include:
 A few of the components have been renamed to clarify their intent.
 
 ```
-/app (root folder)
+/app
   /component	
 	  /home (aka main)
 		- homePage 
