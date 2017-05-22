@@ -1,6 +1,6 @@
 ## Legacy Choo application structure with parent/child component relationships
 
-This page is an outline of the folder, container and component structures
+This page outlines the folder, container and component structures of the legacy Choo web application. It will provide information to guide the React upgrade.
 
 Main Page (mainView)
 -----------------------------
