@@ -37,27 +37,25 @@ Application State
     splitDistrict: boolean; // logic requires full address entry (city & state not required)
 
     // manual input address
-    address: string; // cachedAddress
+    address: string; // cachedAddress - street, city, state entered
 
     // automatically geolocating
-    geolocation: string; // cachedGeo,
-    geoCacheTime: string; // cachedGeoTime,
-    allowBrowserGeo: string; // cachedAllowBrowserGeo,
-    cachedCity: string; // cachedCity
+    // There might be opportunity for consolidation of data here?????
+    geolocation: string; // cachedGeo
+    geoCacheTime: string; // cachedGeoTime
+    allowBrowserGeo: boolean; // cachedAllowBrowserGeo - overrides in 5 seconds if choice is not allowed
+    cachedCity: string; // cachedCity - set by IPinfo
 
     // local user stats
-    userStats: string;  // localStats
+    userStats: string;  // cached localStats - list of all calls
 
     // view state
-    getInfo: boolean; *** used in app.js and content.js
-    activeIssue: boolean; *** used in app.js
-    completeIssue: boolean; *** no longer used
     askingLocation: boolean;
     fetchingLocation: boolean; // cachedFetchingLocation,
-    validatingLocation: boolean;  // receiveActiveIssues() reducer	
-    locationFetchType: enum; // cachedLocationFetchType,
+    ****validatingLocation: boolean;  // receiveActiveIssues() reducer - put in location component local state???	
+    locationFetchType: enum; // cachedLocationFetchType (IP_INFO, ADDRESS, BROWSER_GEOLOCATION)
     contactIndices: string[]; // initialized as an object in Choo app
-    completedIssues: IIssue[]; // completedIssues;
+    completedIssues: string[]; // cached completedIssues - list of issue ids
 ```
 Reducers
 ```
