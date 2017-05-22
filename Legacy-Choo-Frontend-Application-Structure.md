@@ -74,8 +74,8 @@ translation - i18n
 Routes
 -----------------------------
 ```
-  / -> ./pages/mainView.js (hypothesis on right side)
-  /issue -> ./pages/mainView.js (call on right side)
+  / -> ./pages/mainView.js (hypothesis component on right side of page)
+  /issue -> ./pages/mainView.js (call component on right side of page)
     :issueid -> ./pages/mainView.js
   /done -> ./pages/doneView.js
     :issueid -> ./pages/doneView.js
