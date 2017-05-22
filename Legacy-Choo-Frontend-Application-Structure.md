@@ -1,5 +1,7 @@
 ## Legacy Choo application structure with parent/child component relationships
 
+This page is an outline of the folder, container and component structures
+
 Main Page (mainView)
 -----------------------------
 Page Left side
@@ -18,7 +20,7 @@ content - container for right side of page
 -- promote - twitter/facebook links and other promo material
 -- callcount - call total
 - call - container holding selected issue's call-related info
--- contact - current contact data
+-- contact - current contact's data
 (-- noContact - if no contact)
 -- script - call script
 ---- scriptFormat - interpolated script
