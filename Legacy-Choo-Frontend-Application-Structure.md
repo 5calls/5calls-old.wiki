@@ -78,7 +78,7 @@ Routes
   /issue -> ./pages/mainView.js (call component on right side of page)
     :issueid -> ./pages/mainView.js
   /done -> ./pages/doneView.js
-    :issueid -> ./pages/doneView.js
+    :issueid -> ./pages/doneView.js (issue id used in twitter and facebook share)
   /about -> ./pages/aboutView.js
   /impact -> ./pages/impactView.js
   /more -> ./pages/issuesView.js
