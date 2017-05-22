@@ -1,4 +1,4 @@
-## Component and Folder structure
+## Component and Folder Structure
 
 Top-level folders include:
 1. component - contain components, containers and pages, which are all technically React components. Subfolders are divided by pages.
