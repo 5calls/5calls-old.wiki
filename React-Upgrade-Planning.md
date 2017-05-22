@@ -2,4 +2,5 @@
 
 This section of the wiki is devoted to planned the upgrade of the [5 Calls website](https://5calls.org) to use the [React](https://facebook.github.io/react/) UI library with [Redux](http://redux.js.org/) state management and [TypeScript](https://www.typescriptlang.org/) to promote type safety. This upgrade path was decided based discussions in [Issue #260](/5calls/5calls/issues/260).
 
-### [Proposed React Component and Folder Structure](/5calls/5calls/wiki/Proposed-React-Component-and-Folder-Structure)
+#### [Legacy Choo Frontend Application Structure](/5calls/5calls/wiki/Legacy-Choo-Frontend-Application-Structure)
+#### [Proposed React Component and Folder Structure](/5calls/5calls/wiki/Proposed-React-Component-and-Folder-Structure)
