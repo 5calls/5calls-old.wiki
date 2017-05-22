@@ -1,4 +1,4 @@
-## Component and Folder Structure
+## Proposed Component and Folder Structure for the React Upgrade
 
 Top-level folders organized below the `app` root folder:
 1. component - contain components, containers and pages, which are all technically React components. Subfolders are divided by pages.
