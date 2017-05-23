@@ -8,6 +8,7 @@ Top-level folders organized below the `app` root folder:
 A few of the components have been renamed to clarify their intent.
 
 **@oderby does `/redux/callState` contain the issues state (issues/more issues loaded from backend)?**
+**@cdoremus: this is being fleshed out in the Redux State Management document**
 ```
 /app
   /component	
