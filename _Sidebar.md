@@ -3,3 +3,4 @@
 ### [React Upgrade Planning](/5calls/5calls/wiki/React-Upgrade-Planning)
 * [Legacy Choo Frontend Application Structure](/5calls/5calls/wiki/Legacy-Choo-Frontend-Application-Structure)
 * [Proposed React Component and Folder Structure](/5calls/5calls/wiki/Proposed-React-Component-and-Folder-Structure)
+* [Redux State Management](/5calls/5calls/wiki/Redux-State-Management)
