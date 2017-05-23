@@ -93,7 +93,7 @@ enum LocationFetchType {
    fetchingLocation: boolean
 
 * userStats - in localstorage
-   userStats: string
+   userStats: UserStat[]
 
 * callState
    contactIndices: string[]
