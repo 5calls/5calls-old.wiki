@@ -102,7 +102,16 @@ enum LocationFetchType {
 ```
 #### Thunks
 ```
-* remoteData
-* reportData
-* locationProcessing
+* fetchActiveIssues 
+  - gets issue list with associated contacts
+* fetchInactiveIssues 
+  - gets issue list with associated contacts
+* fetchReport
+  - gets total call count
+* fetchLocationByIP
+  - uses ipinfo.io
+* fetchLocationByBrowserGeolocation
+  - uses navigator.geolocation
+
+
 ```
