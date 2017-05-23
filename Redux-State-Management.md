@@ -1,7 +1,9 @@
-#### 5 Calls Redux State Management (work-in-progress)
+### 5 Calls Redux State Management (work-in-progress)
 
-------------------------------------------------------
-Entities
+This page explores Redux state management, focusing on major Entities, Application State, Reducers and Thunks. Action Creator definitions will be occur as the application is implemented.
+
+-----------------------
+#### Entities
 ```
 interface IIssue {
   id: number;
@@ -39,7 +41,7 @@ enum LocationFetchType {
 }
 
 ```
-Application State
+#### Application State
 ```
     // remote data
     activeIssues: IIssue[];
@@ -63,12 +65,11 @@ Application State
     // view state
     askingLocation: boolean;
     fetchingLocation: boolean; // cached
-    ****validatingLocation: boolean;  // receiveActiveIssues() reducer - put in location component local state???	
     locationFetchType: LocationFetchType; // cached
     contactIndices: string[]; // contact id array
     completedIssues: string[]; // cached - issue id array
 ```
-Reducers
+#### Reducers
 ```
 * remoteData
    issues: IIssue[] 
@@ -85,7 +86,7 @@ Reducers
    geoCacheTime: string
    allowBrowserGeo: boolean
    cachedCity: string
-   locationFetchType: enum
+   locationFetchType: LocationFetchType
 
 * locationProcessing - asking and fetching location
    askingLocation: boolean
@@ -98,9 +99,8 @@ Reducers
    contactIndices: string[]
    completedIssues: string[]
 
-* viewState - ???????
 ```
-Thunks
+#### Thunks
 ```
 * remoteData
 * reportData
