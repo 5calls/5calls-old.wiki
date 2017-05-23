@@ -6,3 +6,4 @@ We are trying to not get too much into the weeds with these documents. What that
 
 #### [Legacy Choo Frontend Application Structure](/5calls/5calls/wiki/Legacy-Choo-Frontend-Application-Structure)
 #### [Proposed React Component and Folder Structure](/5calls/5calls/wiki/Proposed-React-Component-and-Folder-Structure)
+#### [Redux State Management (work-in-progress)](/5calls/5calls/wiki/Redux-State-Management)
