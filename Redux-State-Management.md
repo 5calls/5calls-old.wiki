@@ -11,7 +11,7 @@ interface IIssue {
   reason: string;
   script: string;
   contacts?: IContact[];
-  inactive: boolean // should this be an enum (active, inactive or dead)?
+  inactive: boolean; // should this be an enum (active, inactive or dead)?
 }
 
 interface IContact {
@@ -21,7 +21,7 @@ interface IContact {
   party: string; // enum ???
   state: string;
   area?: string;
-  fieldOffices?: IFieldOffice[]
+  fieldOffices?: IFieldOffice[];
 }
 
 interface IFieldOffice {
@@ -42,15 +42,21 @@ enum LocationFetchType {
 
 ```
 #### Application State
+
+It should be noted that as application development proceeds, some application state listed here may be more appropriately part of local component state
+
 ```
     // remote data
-    activeIssues: IIssue[];
-    moreIssues: IIssue[]; // renamed inactiveIssues
+    activeIssues: IIssue[]; // includes contacts
+    moreIssues: IIssue[]; // renamed inactiveIssues - includes contacts
+    splitDistrict: boolean; // if true, location lookup is required by address (city & state is optional) to fetch the user's issues with correct contacts
+
+    // report data
     totalCalls: number;
-    splitDistrict: boolean; // logic requires full address entry (city & state not required)
 
     // manual input address
-    address: string; // cachedAddress - street, city, state entered
+    address: string; // cachedAddress - zip code or street, city & state entered
+    invalidAddress: boolean; 
 
     // automatic geolocation
     // There might be opportunity for consolidation of data here?????
@@ -72,46 +78,50 @@ enum LocationFetchType {
 #### Reducers
 ```
 * remoteData
-   issues: IIssue[] 
-   activeIssues: IIssue[]
-   inactiveIssues: IIssue[]
-   splitDistrict: boolean 
+   activeIssues: IIssue[];
+   inactiveIssues: IIssue[];
+   splitDistrict: boolean; 
 
 * reportData
-   totalCalls: number // call count
+   totalCalls: number; // call count
 
 * locationInfo
-   address: string
-   geolocation: string
-   geoCacheTime: string
-   allowBrowserGeo: boolean
-   cachedCity: string
-   locationFetchType: LocationFetchType
-
+   address: string; // can be zip code or full address
+   invalidAddress: boolean; 
+   geolocation: string;
+   geoCacheTime: string;
+   allowBrowserGeo: boolean;
+   cachedAddress: string;
+   cachedCity: string;
+   locationFetchType: LocationFetchType;
+   
 * locationProcessing - asking and fetching location
-   askingLocation: boolean
-   fetchingLocation: boolean
+   askingLocation: boolean;
+   fetchingLocation: boolean;
 
 * userStats - in localstorage
-   userStats: UserStat[]
+   userStats: UserStat[];
 
 * callState
-   contactIndices: string[]
-   completedIssues: string[]
+   currentIssue: IIssue;
+   contactIndices: string[];
+   completedIssues: string[];
 
 ```
 #### Thunks
 ```
 * fetchActiveIssues 
-  - gets issue list with associated contacts
+  - gets active issue list with associated contacts
+  - if splitDistrict===true, then a location lookup is required using address (city & state is optional) to get an issue list with proper contacts 
 * fetchInactiveIssues 
-  - gets issue list with associated contacts
+  - gets inactive issue list with associated contacts
+  - if splitDistrict===true, then a location lookup is required using address (city & state is optional) to get an issue list with proper contacts 
 * fetchReport
   - gets total call count
 * fetchLocationByIP
   - uses ipinfo.io
+  - returned {ip: string; hostname: string; city: state; region: string /*state*/; loc: string /*long,lat*/;org: string/*internet provider*/; postal: string /*zip code*/}
 * fetchLocationByBrowserGeolocation
   - uses navigator.geolocation
-
 
 ```
