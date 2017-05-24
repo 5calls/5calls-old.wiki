@@ -50,28 +50,29 @@ It should be noted that as application development proceeds, some application st
     activeIssues: IIssue[]; // includes contacts
     moreIssues: IIssue[]; // renamed inactiveIssues - includes contacts
     splitDistrict: boolean; // if true, location lookup is required by address (city & state is optional) to fetch the user's issues with correct contacts
+    invalidAddress: boolean;
+    normalizedLocation: string; // used to set cached city
 
     // report data
     totalCalls: number;
 
+    // location-related
+    locationFetchType: LocationFetchType; // cached
     // manual input address
     address: string; // cachedAddress - zip code or street, city & state entered
-    invalidAddress: boolean; 
-
+    validatingLocation: boolean; // location being validated
+    fetchingLocation: boolean;  // location being fetched
+    askingLocation: boolean;
     // automatic geolocation
     // There might be opportunity for consolidation of data here?????
     geolocation: string; // cached
     geoCacheTime: string; // cached
     allowBrowserGeo: boolean; // cached - overrides in 5 seconds if choice is not allowed
-    cachedCity: string; // cached - set with ipinfo call
-
+ 
     // local user stats
     userStats: UserStat[];  // cached - array of call data
 
-    // view state
-    askingLocation: boolean;
-    fetchingLocation: boolean; // cached
-    locationFetchType: LocationFetchType; // cached
+    // call state
     contactIndices: string[]; // contact id array
     completedIssues: string[]; // cached - issue id array
 ```
@@ -86,18 +87,20 @@ It should be noted that as application development proceeds, some application st
    totalCalls: number; // call count
 
 * locationInfo
+   locationFetchType: LocationFetchType;
    address: string; // can be zip code or full address
    invalidAddress: boolean; 
+
    geolocation: string;
    geoCacheTime: string;
    allowBrowserGeo: boolean;
    cachedAddress: string;
    cachedCity: string;
-   locationFetchType: LocationFetchType;
    
-* locationProcessing - asking and fetching location
-   askingLocation: boolean;
-   fetchingLocation: boolean;
+* locationProcessing 
+   askingLocation: boolean; 
+   fetchingLocation: boolean; // location being fetched
+   validatingLocation: boolean;  // location being validated 
 
 * userStats - in localstorage
    userStats: UserStat[];
@@ -113,14 +116,18 @@ It should be noted that as application development proceeds, some application st
 * fetchActiveIssues 
   - gets active issue list with associated contacts
   - if splitDistrict===true, then a location lookup is required using address (city & state is optional) to get an issue list with proper contacts 
+
 * fetchInactiveIssues 
   - gets inactive issue list with associated contacts
   - if splitDistrict===true, then a location lookup is required using address (city & state is optional) to get an issue list with proper contacts 
+
 * fetchReport
   - gets total call count
+
 * fetchLocationByIP
   - uses ipinfo.io
   - returned {ip: string; hostname: string; city: state; region: string /*state*/; loc: string /*long,lat*/;org: string/*internet provider*/; postal: string /*zip code*/}
+
 * fetchLocationByBrowserGeolocation
   - uses navigator.geolocation
 
