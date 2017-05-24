@@ -73,6 +73,7 @@ It should be noted that as application development proceeds, some application st
     userStats: UserStat[];  // cached - array of call data
 
     // call state
+    currentIssue: IIssue;
     contactIndices: string[]; // contact id array
     completedIssues: string[]; // cached - issue id array
 ```
@@ -115,10 +116,12 @@ It should be noted that as application development proceeds, some application st
 ```
 * fetchActiveIssues 
   - gets active issue list with associated contacts
+  - requires an address entered by the user or obtained using ipinfo.io or browser geolocation API
   - if splitDistrict===true, then a location lookup is required using address (city & state is optional) to get an issue list with proper contacts 
 
 * fetchInactiveIssues 
   - gets inactive issue list with associated contacts
+  - requires an address entered by the user or obtained using ipinfo.io or browser geolocation API
   - if splitDistrict===true, then a location lookup is required using address (city & state is optional) to get an issue list with proper contacts 
 
 * fetchReport
@@ -129,6 +132,6 @@ It should be noted that as application development proceeds, some application st
   - returned {ip: string; hostname: string; city: state; region: string /*state*/; loc: string /*long,lat*/;org: string/*internet provider*/; postal: string /*zip code*/}
 
 * fetchLocationByBrowserGeolocation
-  - uses navigator.geolocation
+  - uses navigator.geolocation API
 
 ```
