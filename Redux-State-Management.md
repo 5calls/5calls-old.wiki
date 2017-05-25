@@ -2,7 +2,7 @@
 
 This page explores Redux state management, focusing on major Entities, Application State, Reducers and Thunks. Action Creator definitions will be occur as the application is implemented.
 
------------------------
+----------------------
 #### Entities
 ```
 interface IIssue {
@@ -13,6 +13,7 @@ interface IIssue {
   contacts?: IContact[];
   inactive: boolean; // should this be an enum (active, inactive or dead)?
 }
+
 
 interface IContact {
   name: string;
@@ -112,7 +113,7 @@ It should be noted that as application development proceeds, some application st
    completedIssues: string[];
 
 ```
-#### Thunks
+#### Middleware Thunks
 ```
 * fetchActiveIssues 
   - gets active issue list with associated contacts
