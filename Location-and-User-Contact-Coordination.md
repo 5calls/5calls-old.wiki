@@ -17,14 +17,18 @@ The issues that are shown on the 5 Calls front-end are obtained from the back-en
 
 4. User Address Entry
 
-### Contact Lookup Sequence
+### Issue/Contact Lookup Sequence
 
-1. Location lookup finishes
+1. Location lookup completes (any one of the 4 steps above is successful)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#8659;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#8659; Issue API lookup initiated with location (address param)
 
-2. Issue API Lookup initiated with address
+2. Issues returned with contacts
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#8659;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#8659; Location is a split district
 
-3. Issues returned with contacts
+3. Request Use enter detailed street address (city & state optional)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#8659; Location lookup with detailed address
+
+4. Issues returned with proper district contacts
