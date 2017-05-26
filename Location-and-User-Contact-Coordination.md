@@ -18,24 +18,13 @@ The issues that are shown on the 5 Calls front-end are obtained from the back-en
 4. User Address Entry
 
 ### Contact Lookup Sequence
-1. Initial page load
+
+1. Location lookup finishes
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#8659;
 
-2. Issue API Lookup initiated with no address
+2. Issue API Lookup initiated with address
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#8659;
 
-3. Issues returned without contacts
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#8659;
-
-4. Location lookup finishes (depending on timing, steps 1-3 may be skipped)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#8659;
-
-5. Issue API Lookup initiated with address
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#8659;
-
-6. Issues returned with contacts
+3. Issues returned with contacts
