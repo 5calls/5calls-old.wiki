@@ -79,6 +79,9 @@ It should be noted that as application development proceeds, some application st
     completedIssues: string[]; // cached - issue id array
 ```
 #### Reducers
+
+Reducers are listed with state they will be processing
+
 ```
 * remoteData
    activeIssues: IIssue[];
@@ -114,6 +117,9 @@ It should be noted that as application development proceeds, some application st
 
 ```
 #### Middleware Thunks
+
+Thunks are responsible for asynchronous interactions with the backend or local storage, dispatching resulting data to the Redux store.
+
 ```
 * fetchActiveIssues 
   - gets active issue list with associated contacts
