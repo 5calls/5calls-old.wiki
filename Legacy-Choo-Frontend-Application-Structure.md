@@ -19,9 +19,9 @@ Page Right Side
   - hypothesis - welcome/home page shown on first page load
     - promote - twitter/facebook links and other promo material
     - callcount - call total
-  - call - container holding selected issue's call-related info
+  - call - container holding selected issue's call-related data when an issue is selected
     - contact - current contact's data
-    (- noContact - if no contact, which happens initially with a split district)
+    (- noContact - if no contact; happens initially with a split district or when location lookup is not completed)
     - script - call script
       - scriptFormat - interpolated script
         - scriptLine - individual script lines
@@ -35,7 +35,7 @@ Page Left Side
 ```
 Page Right Side
 ```
-- issuesInactive - 'more issue' page - child of call
+- issuesInactive - 'more issue' page - child of call container
   - issuesListInactive
 ```
 Impact Page (impactView) - from Impact footer link
