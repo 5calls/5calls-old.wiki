@@ -1,6 +1,6 @@
 ## React-Redux Unit Testing Options (work-in-progress)
 
-This page is to discuss the unit testing options for a React-Redux application.
+This page is to discuss the unit testing options and consideration for a React-Redux application built with TypeScript.
 
 ### Jest
 
@@ -18,4 +18,7 @@ Enzyme -- created by Airbnb -- is a JavaScript testing utility for React applica
 
 Unlike all-in-one framework like Jest, Enzyme is designed to work with a number of assertion libraries and test runners. Mocha and Chai are commonly used with Enzyme and it has the capability to work with Karma to do in-browser testing.
 
+### Available TypeScript Type Definitions
+
+Unit testing library APIs can be complex, so it is advantageous to use TypeScript type definitions to facilitate IDE code completion. This section will examine the availability of type definitions for the React-Redux unit testing libraries and helper utilities under consideration.
 
