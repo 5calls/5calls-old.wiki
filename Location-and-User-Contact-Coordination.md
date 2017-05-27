@@ -2,12 +2,6 @@
 
 The issues that are shown on the 5 Calls front-end are obtained from the back-end with each issue having the appropriate political contacts (member of Congress, Governor, AG, etc) attached. But the user's location needs to be know so the proper contacts can be shown with each issue. The coordination of location and issue/contact lookups is the subject of this page.
 
-https://github.com/5calls/5calls/tree/wiki-assets/Location-and-User-Contact-Coordination/Location-ContactCoordination.png
-
-
-![Location Contact Coordination diagram](https://github.com/5calls/5calls/tree/wiki-assets/Location-and-User-Contact-Coordination/Location-ContactCoordination.png)
-
-
 ### Location Lookup Sequence
 1. Lookup in cache 
 
