@@ -18,6 +18,8 @@ This is the in-browser testing option. In-browser testing is not very popular in
 ------------------------------------------------------------
 BACKGROUND NOTES TO BE REMOVED
 
+**[Collection of React-Redux unit-test links](https://github.com/markerikson/react-redux-links/blob/master/react-redux-testing.md)**
+
 ### Jest
 
 Jest -- created by the React team at Facebook -- appears to be the fast-track unit testing library these days for React-Redux applications. It's most attractive features are:
