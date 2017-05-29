@@ -1,6 +1,20 @@
 ## React-Redux Unit Testing Options (work-in-progress)
 
-This page is to discuss the unit testing options and consideration for a React-Redux application built with TypeScript.
+This page is to discuss the unit testing options for a React-Redux application built with TypeScript.
+
+There appears to be three major options to consider at this time:
+
+1. ### Jest with Enzyme
+This is the option favored by Facebook and is built into `create-react-app`
+
+2. ### Mocha and Chai with Enzyme
+This appears to be the most popular option with the React community at this time.
+
+3. ### ???Mocha/Chai/Enzyme/Karma
+This is the in-browser testing option. At this point in-browser testing is not very popular in the React community as those kind of tests are thought to be an end-to-end testing concern.
+
+------------------------------------------------------------
+BACKGROUND INFO: TO BE REMOVED
 
 ### Jest
 
