@@ -7,16 +7,16 @@ There appears to be three major options to consider at this time:
 1. ### Jest with Enzyme
 Jest is the unit test option favored by Facebook and is built into `create-react-app`. It has grown in popularity in recent months after a major upgrade in 2016 (see [Jest in 2016 blog post](http://facebook.github.io/jest/blog/2016/12/15/2016-in-jest.html)). 
 
-[Enzyme](http://airbnb.io/enzyme/) is often paired with Jest (and others -- see below) as it provides easy access to the underlying DOM rendered by a React component.
+[Enzyme](http://airbnb.io/enzyme/) is often paired with Jest (and others -- see below) as it provides easy access to component props and state and its rendered DOM.
 
 2. ### Mocha and Chai with Enzyme
-This appears to be the most popular option with the React community at this time. It pairs the popular Mocha and Chai libraries with Enzyme for DOM access.
+This appears to be the most popular option with the React community at this time. It pairs the popular Mocha and Chai libraries with Enzyme for component props/state/DOM access.
 
-3. ### ???Karma with Mocha/Chai/Enzyme _(TODO: Needs a prototype)_
-This is the in-browser testing option. At this point in-browser testing is not very popular in the React community as those kind of tests are thought to be an end-to-end testing concern.
+3. ### Karma with Mocha/Chai/Enzyme _(TODO: Needs a prototype)_
+This is the in-browser testing option. In-browser testing is not very popular in the React community as those kind of tests are thought to be an end-to-end testing concern.
 
 ------------------------------------------------------------
-BACKGROUND INFO: TO BE REMOVED
+BACKGROUND NOTES TO BE REMOVED
 
 ### Jest
 
