@@ -5,12 +5,14 @@ This page is to discuss the unit testing options for a React-Redux application b
 There appears to be three major options to consider at this time:
 
 1. ### Jest with Enzyme
-This is the option favored by Facebook and is built into `create-react-app`
+Jest is the unit test option favored by Facebook and is built into `create-react-app`. It has grown in popularity in recent months after a major upgrade in 2016 (see [Jest in 2016 blog post](http://facebook.github.io/jest/blog/2016/12/15/2016-in-jest.html)). 
+
+[Enzyme](http://airbnb.io/enzyme/) is often paired with Jest (and others -- see below) as it provides easy access to the underlying DOM rendered by a React component.
 
 2. ### Mocha and Chai with Enzyme
-This appears to be the most popular option with the React community at this time.
+This appears to be the most popular option with the React community at this time. It pairs the popular Mocha and Chai libraries with Enzyme for DOM access.
 
-3. ### ???Mocha/Chai/Enzyme/Karma
+3. ### ???Karma with Mocha/Chai/Enzyme _(TODO: Needs a prototype)_
 This is the in-browser testing option. At this point in-browser testing is not very popular in the React community as those kind of tests are thought to be an end-to-end testing concern.
 
 ------------------------------------------------------------
