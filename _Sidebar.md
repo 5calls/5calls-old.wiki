@@ -1,6 +1,6 @@
 ## [Home](/5calls/5calls/wiki/Home)
 ### [Product Development Process](/5calls/5calls/wiki/Product-Development-Process)
-### [React Upgrade Planning](/5calls/5calls/wiki/React-Upgrade-Planning)
+### [Choo to React Port Planning](/5calls/5calls/wiki/React-Port-Planning)
 * [Legacy Choo Frontend Application Structure](/5calls/5calls/wiki/Legacy-Choo-Frontend-Application-Structure)
 * [Location and User Contact Coordination](/5calls/5calls/wiki/Location-and-User-Contact-Coordination)
 * [Proposed React Component and Folder Structure](/5calls/5calls/wiki/Proposed-React-Component-and-Folder-Structure)
