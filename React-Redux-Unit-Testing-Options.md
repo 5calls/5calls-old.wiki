@@ -24,8 +24,10 @@ BACKGROUND NOTES TO BE REMOVED
 
 Jest -- created by the React team at Facebook -- appears to be the fast-track unit testing library these days for React-Redux applications. It's most attractive features are:
 * Minimal configuration - works out-of-the box with an app created with create-react-app
+* Jest automatically finds test files - no need for configuration
+* Autosets NODE_ENV=test for all shells
 * Fast - tests are run in parallel
-* Built-in code coverage measurement
+* Built-in code coverage using Istanbul
 * Built-in assertion library
 * Built-in mocking API
 * Easy snapshot testing to assert component rendering
