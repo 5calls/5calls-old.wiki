@@ -31,6 +31,7 @@ Jest -- created by the React team at Facebook -- appears to be the fast-track un
 * Built-in assertion library
 * Built-in mocking API
 * Easy snapshot testing to assert component rendering
+* Redux Dev Tools auto-create Jest unit tests for reducers
 
 A `TestUtils` utility in the `react-dom` library is often paired with Jest to assert component behaviors. Another test utility used with Jest is Enzyme that is described below.
 
