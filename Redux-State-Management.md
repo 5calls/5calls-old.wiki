@@ -75,8 +75,8 @@ It should be noted that as application development proceeds, some application st
 
     // call state
     currentIssue: IIssue;
-    contactIndices: string[]; // contact id array
-    completedIssues: string[]; // cached - issue id array
+    contactIndexes: string[]; // contact indexes array
+    completedIssueIds: string[]; // cached - issue id array
     showFieldOfficeNumbers: boolean; // true when field office numbers link is selected
 ```
 #### Reducers
@@ -113,8 +113,8 @@ Reducers are listed with state they will be processing
 
 * callState
    currentIssue: IIssue;
-   contactIndices: string[];
-   completedIssues: string[];
+   contactIndexes: string[];
+   completedIssueIds: string[];
    showFieldOfficeNumbers: boolean;
 
 ```
