@@ -16,7 +16,7 @@ This appears to be a popular option with the React community. It pairs the popul
 This is the in-browser testing option. In-browser testing is not very popular in the React community as those kind of tests are thought to be an end-to-end testing concern. As a consequence, there isn't a lot of up-to-date documentations or examples showing how to setup this option.
 
 ------------------------------------------------------------
-BACKGROUND NOTES TO BE REMOVED
+BACKGROUND NOTES THAT MAY BE REMOVED LATER
 
 **[Collection of React-Redux unit-test links](https://github.com/markerikson/react-redux-links/blob/master/react-redux-testing.md)**
 
