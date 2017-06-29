@@ -19,3 +19,6 @@ What follows is a listing of known TODOs:
 * Fix numerous other things noted in TODO or FIXME comments in the code
 
 And many other things I missed - additions to the list are welcome
+
+Also, please voice any other ideas, comments or concerns below. Thanks, in advance.
+Craig (cdoremus)
