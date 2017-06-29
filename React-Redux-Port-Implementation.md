@@ -1,14 +1,16 @@
-## Implementation TODOs for the port of the Choo application to React-Redux
+## Implementation Notes on the port of the Choo front-end to React-Redux
 
-A starter for the port of the 5 Calls front-end from Choo to React is temporarily being held in [this repository](https://github.com/cdoremus/5calls-react-port) (note PRs showing active work being done in the development branch). The latest application build is [hosted here](http://104.236.37.184/).
+A starter for the port of the 5 Calls front-end from Choo to React-Redux is temporarily being held in [this repository](https://github.com/cdoremus/5calls-react-port) (note PRs showing active work being done in the development branch). The latest application build is [hosted here](http://104.236.37.184/).
+
+As noted in the [repository's Readme file](https://github.com/cdoremus/5calls-react-port/blob/master/README.md), the Create React App (CRA) utility was used to jump start development. This hides Webpack configuration from the user. At some point we might want to expose the configuration using the CRA eject feature.
 
 What follows is a listing of known TODOs:
 * Implement More issues/ Categories page
 * Implement User stats and Impact page
-* Implement internationalization (i18n)
+* Implement internationalization (i18n) - i18n key values have been put in code comments to aid this task
 * Format Script component on Call page
 * Implement Unit testing throughout (Jest is favored at this point) 
-* Move over end-to-end tests from Choo repository
+* Copy end-to-end tests from Choo repository
 * Post issue outcomes to Go back-end upon issue completion
 * Implement Town Hall component and incorporate into Done page
 * Hide and show contact field office numbers on Call page
