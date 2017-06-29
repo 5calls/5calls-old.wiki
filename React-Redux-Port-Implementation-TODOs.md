@@ -1,15 +1,21 @@
 ## Implementation TODOs for the port of the Choo application to React-Redux
 
+A starter for the port of the 5 Calls front-end from Choo to React is temporarily being held in [this repository](https://github.com/cdoremus/5calls-react-port) (note PRs showing active work being done in the development branch). The latest application build is [hosted here](http://104.236.37.184/).
+
+What follows is a listing of known TODOs:
 * Implement More issues/ Categories page
 * Implement User stats and Impact page
 * Implement internationalization (i18n)
 * Format Script component on Call page
+* Implement Unit testing throughout (Jest is favored at this point) 
+* Move over end-to-end tests from Choo repository
+* Post issue outcomes to Go back-end upon issue completion
 * Implement Town Hall component and incorporate into Done page
 * Hide and show contact field office numbers on Call page
 * Implement browser geolocation
 * Add i18n to FAQ page
 * Add custom outcomes like what has been done with the Trumpcare tracker
 * Implement error checking in many places including during geolocation
-* Numerous other things noted in TODO or FIXME comments in code
+* Fix numerous other things noted in TODO or FIXME comments in the code
 
 And many other things I missed - additions to the list are welcome
