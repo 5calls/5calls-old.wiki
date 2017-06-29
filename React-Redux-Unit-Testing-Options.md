@@ -45,7 +45,3 @@ In addition, as stated above, Enzyme works with Jest and provides an more concis
 
 Enzyme can also work with Karma, which provides an in-browser testing option, one that has a configuration burden. You cannot mix Jest with this option since Jest relies on a mocked version of the DOM called `jsdom` and is not designed to work in a real browser.
 
-### Available TypeScript Type Definitions
-
-Unit testing library APIs can be complex, so it is advantageous to use TypeScript type definitions to facilitate IDE code completion. This section will examine the availability of type definitions for the React-Redux unit testing libraries and helper utilities under consideration.
-
