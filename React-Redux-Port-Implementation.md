@@ -13,10 +13,12 @@ What follows is a listing of known TODOs:
 * Copy end-to-end tests from Choo repository
 * Post issue outcomes to Go back-end upon issue completion
 * Implement Town Hall component and incorporate into Done page
+* Implement a Local Storage service and use it to persist state
 * Hide and show contact field office numbers on Call page
 * Implement browser geolocation
 * Add i18n to FAQ page
 * Add custom outcomes like what has been done with the Trumpcare tracker
+* Upgrade to TypeScript 2.4 and use string-based enums for action types
 * Implement error checking in many places including during geolocation
 * Fix numerous other things noted in TODO or FIXME comments in the code
 
