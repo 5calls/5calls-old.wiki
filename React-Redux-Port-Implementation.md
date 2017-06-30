@@ -16,6 +16,7 @@ What follows is a listing of known TODOs:
 * Implement a Local Storage service and use it to persist state
 * Hide and show contact field office numbers on Call page
 * Implement browser geolocation
+* Implement [coordination of Location and Issue/Contact lookups](https://github.com/5calls/5calls/wiki/Location-and-User-Contact-Coordination)
 * Add i18n to FAQ page
 * Add custom outcomes like what has been done with the Trumpcare tracker
 * Upgrade to TypeScript 2.4 and use string-based enums for action types
