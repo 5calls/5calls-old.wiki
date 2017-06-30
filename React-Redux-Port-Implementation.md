@@ -26,4 +26,4 @@ What follows is a listing of known TODOs:
 And many other things I missed - additions to the list are welcome
 
 Also, please voice any other ideas, comments or concerns below. Thanks, in advance.
-Craig (cdoremus)
+<br/>Craig (cdoremus)
