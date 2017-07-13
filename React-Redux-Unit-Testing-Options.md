@@ -16,9 +16,7 @@ This appears to be a popular option with the React community. It pairs the popul
 This is the in-browser testing option. In-browser testing is not very popular in the React community as those kind of tests are thought to be an end-to-end testing concern. As a consequence, there isn't up-to-date documentation or examples showing how to setup this option.
 
 ------------------------------------------------------------
-BACKGROUND NOTES THAT MAY BE REMOVED LATER
-
-**[Collection of React-Redux unit-test links](https://github.com/markerikson/react-redux-links/blob/master/react-redux-testing.md)**
+BACKGROUND NOTES:
 
 ### Jest
 
@@ -26,7 +24,7 @@ Jest -- created by the React team at Facebook -- appears to be the fast-track un
 * Minimal configuration - works out-of-the box with an app created with create-react-app
 * Jest automatically finds test files - no need for configuration
 * Autosets NODE_ENV=test for all shells
-* Fast - tests are run in parallel
+* Fast - by default all tests are run in parallel
 * Built-in code coverage using Istanbul
 * Built-in assertion library
 * Built-in mocking API
@@ -45,3 +43,4 @@ In addition, as stated above, Enzyme works with Jest and provides an more concis
 
 Enzyme can also work with Karma, which provides an in-browser testing option, one that has a configuration burden. You cannot mix Jest with this option since Jest relies on a mocked version of the DOM called `jsdom` and is not designed to work in a real browser.
 
+**[Collection of React-Redux unit-test links](https://github.com/markerikson/react-redux-links/blob/master/react-redux-testing.md)**
