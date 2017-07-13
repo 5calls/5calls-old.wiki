@@ -9,6 +9,7 @@ What follows is a listing of known TODOs:
 * Implement User stats and Impact page
 * Implement internationalization (i18n) - i18n key values have been put in code comments to aid this task
 * Format Script component on Call page
+* Implement `/issue/:id` route to a Call Page with the issue specified by the id
 * Implement Issues Link component for Script page
 * Implement Unit testing throughout (Jest is favored at this point) 
 * Copy end-to-end tests from Choo repository
