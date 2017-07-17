@@ -5,7 +5,7 @@ This page is to discuss the unit testing options for a React-Redux application b
 There appears to be three major options to consider at this time:
 
 1. ### Jest with Enzyme
-Jest is the unit test option favored by Facebook and is built into `create-react-app`. It had a major upgrade in 2016 (see [Jest in 2016 blog post] (http://facebook.github.io/jest/blog/2016/12/15/2016-in-jest.html)) and appears to be building a lot of recent momentum in the React community due to its easy configuration and Snapshot testing (asserts the rendering of a component's tree). 
+Jest is the unit test option favored by Facebook and is built into [create-react-app](https://github.com/facebookincubator/create-react-app). It had a major upgrade in 2016 (see [Jest in 2016 blog post] (http://facebook.github.io/jest/blog/2016/12/15/2016-in-jest.html)) and appears to be building a lot of recent momentum in the React community due to its easy configuration and Snapshot testing (asserts the rendering of a component's tree). 
 
 [Enzyme](http://airbnb.io/enzyme/) is often paired with Jest (and others -- see below) as it provides easy access to component props and state and its rendered DOM.
 
