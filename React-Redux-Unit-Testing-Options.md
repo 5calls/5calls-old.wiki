@@ -28,7 +28,7 @@ Jest -- created by the React team at Facebook -- appears to be the fast-track un
 * Built-in code coverage using Istanbul
 * Built-in assertion library
 * Built-in mocking API
-* Watch mode has a filtering option (p) for running a single file or group of files selected by a regex
+* Watch mode filtering options for running file(s) or test(s) selected by a regex
 * Easy snapshot testing to assert component rendering
 * Redux Dev Tools auto-create Jest unit tests for reducers
 
