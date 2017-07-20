@@ -7,7 +7,7 @@ As noted in the [repository's Readme file](https://github.com/cdoremus/5calls-re
 What follows is a listing of known TODOs (~~Strikethrough~~ items have been assigned to an issue in the react-dev repo):
 * Implement More issues/ Categories page
 * Implement User stats and Impact page
-* Implement internationalization (i18n) - i18n key values have been put in code comments to aid this task
+* ~~Implement internationalization (i18n) - i18n key values have been put in code comments to aid this task~~ react-dev #6
 * Format Script component on Call page
 * ~~Implement `/issue/:id` route to a Call Page with the issue specified by the id~~ react-dev #3
 * Implement Issues Link component for Script page
