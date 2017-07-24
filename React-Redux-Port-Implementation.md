@@ -8,8 +8,8 @@ What follows is a listing of known TODOs (~~Strikethrough~~ items have been assi
 * ~~Implement internationalization (i18n) - i18n key values have been put in code comments to aid this task~~ react-dev #6
 * ~~Implement `/issue/:id` route to a Call Page with the issue specified by the id~~ react-dev #3
 * ~~Implement a Local Storage service and use it to persist state~~ react-dev #4
-* Implement [coordination of Location and Issue/Contact lookups](https://github.com/5calls/5calls/wiki/Location-and-User-Contact-Coordination)
-  * Implement geolocation using ipinfo.io and the browser API
+* ~~Implement [coordination of Location and Issue/Contact lookups](https://github.com/5calls/5calls/wiki/Location-and-User-Contact-Coordination)~~ react-dev #10
+  * ~~Implement geolocation using ipinfo.io and the browser API~~
 * Implement unit test examples as a reference implementation
 * Post issue outcomes to Go back-end upon issue completion
 * Implement More Issues/Categories views
