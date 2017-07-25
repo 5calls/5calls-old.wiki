@@ -10,7 +10,7 @@ What follows is a listing of known TODOs (~~Strikethrough~~ items have been assi
 * ~~Implement a Local Storage service and use it to persist state~~ react-dev #4
 * ~~Implement [coordination of Location and Issue/Contact lookups](https://github.com/5calls/5calls/wiki/Location-and-User-Contact-Coordination)~~ react-dev #10
   * ~~Implement geolocation using ipinfo.io and the browser API~~
-* Implement unit test examples as a reference implementation
+* ~~Implement unit test examples as a reference implementation~~ react-dev #11
 * Post issue outcomes to Go back-end upon issue completion
 * Implement More Issues/Categories views
 * Implement User Stats component and Impact page
