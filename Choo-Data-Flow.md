@@ -63,6 +63,7 @@ main.js
                   -> fetchActiveIssues()
                 -> response.city DOES NOT exist
                   -> fetchLocationBy('address')
+                    -> see fetchLocationBy() call above
               -> parse response error
                 -> fetchLocationBy('address')
                   -> see fetchLocationBy() call above
@@ -90,11 +91,11 @@ main.js
  Click 'Change Location' button -> enter address or zip code -> Click 'Go' button -> 
  issuesLocation.submitAddress() ->
  setLocation(state, address) reducer -> 
-    -> setAddress(state, address) reducer -> org.5calls.location set in local storage -> 
+    -> setAddress(state, address) reducer -> localStorage['org.5calls.location'] = address -> 
       -> state = {address: address, askingLocation: false, validatingLocation: true}
     -> fetchActiveIssues() effect -> http call to API with address param -> https response ->
       -> setCachedCity(state, response) reducer -> response.normalizedLocation -> 
-        org.5calls.geolocation_city = response.normalizedLocation  
+        localStorage['org.5calls.geolocation_city'] = response.normalizedLocation  
         -> state = {cachedCity: response.normalizedLocation}
       -> receiveActiveIssues(state, response) reducer -> parse town hall data from 
       response.divisions into divisions var 
