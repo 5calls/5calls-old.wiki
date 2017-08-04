@@ -1,4 +1,4 @@
-## Choo App Data Flow (as of 8/2/17) ##
+## Call Sequence and Data Flow of the Choo App (as of 8/2/17) ##
 --------------------------------------------------------------------------------------------------
 This page lays out the data flow and call sequence for selected use cases of the Choo version of the 5calls front end.
 ```
