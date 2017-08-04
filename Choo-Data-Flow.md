@@ -29,7 +29,7 @@ main.js
       -> fetchLocationByBrowswer() reducer 
         -> navigator.geolocation.getCurrentPosition(geoSuccess(), geoError()); // args are func refs
           -> geoSuccess(position) 
-            -> window.clearTimeout(slowResponseTimeout()) // func ref arg
+            -> window.clearTimeout(slowResponseTimeout) // function handle
             -> set long & lat vars from position.coords object // uses Math.floor to normalize values
               -> if long & lat exist
                 -> allowBrowserGeolocation(true) reducer
@@ -47,7 +47,7 @@ main.js
                       fetchingLocation: !askingLocation }
                   -> startup() recursive call
           -> geoError()
-            -> window.clearTimeout(slowResponseTimeout()) // func ref arg
+            -> window.clearTimeout(slowResponseTimeout) // function handle
             -> handleBrowserLocationError(error) reducer
       // set timeout function used for slow response      
       -> slowResponseTimeout = window.setTimeout(handleSlowResponse, 5000); // 5000 milis
