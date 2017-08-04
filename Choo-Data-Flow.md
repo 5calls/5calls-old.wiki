@@ -1,6 +1,6 @@
 ## Choo App Data Flow (as of 8/2/17) ##
 --------------------------------------------------------------------------------------------------
-This page lays out the data flow and call sequence for selected use cases of the Choo version of the application.
+This page lays out the data flow and call sequence for selected use cases of the Choo version of the 5calls front end.
 ```
 --------------------------------------------------------------------------------------------------
 1. User navigates to home page
