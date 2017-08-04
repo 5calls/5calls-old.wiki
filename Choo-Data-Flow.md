@@ -1,6 +1,11 @@
 ## Call Sequence and Data Flow of the Choo App (as of 8/2/17) ##
 --------------------------------------------------------------------------------------------------
 This page lays out the data flow and call sequence for selected use cases of the Choo version of the 5calls front end.
+
+A few notes on the pseudocode below:
+* Function calls are indented below caller function
+* Return values of reducers are last in the call sequence and represented as state = {...state_props}
+* The terms 'exists' and 'not exist' represent: (object_ref === true ? 'exists' : 'not exists')
 ```
 --------------------------------------------------------------------------------------------------
 1. User navigates to home page
@@ -28,7 +33,7 @@ main.js
           state.locationFetchType === 'browserGeolocation' && state.geolocation == '') 
       -> fetchLocationByBrowswer() reducer 
         -> navigator.geolocation.getCurrentPosition(geoSuccess(), geoError()); // args are func refs
-          -> geoSuccess(position) 
+          -> geoSuccess(position) function
             -> window.clearTimeout(slowResponseTimeout) // function handle
             -> set long & lat vars from position.coords object // uses Math.floor to normalize values
               -> if long & lat exist
@@ -46,13 +51,14 @@ main.js
                     -> state = { locationFetchType: data, askingLocation: askingLocation, 
                       fetchingLocation: !askingLocation }
                   -> startup() recursive call
-          -> geoError()
+          -> geoError() function
             -> window.clearTimeout(slowResponseTimeout) // function handle
             -> handleBrowserLocationError(error) reducer
       // set timeout function used for slow response      
       -> slowResponseTimeout = window.setTimeout(handleSlowResponse, 5000); // 5000 milis
-        -> handleSlowResponse() 
+        -> handleSlowResponse() function setTimeout() argument
           -> fetchLocationBy('ipAddress') reducer
+            -> see fetchLocationBy() call sequence above 
       ELSE IF (state.locationFetchType === 'ipAddress' && state.geolocation == '')
       -> fetchLocationByIP() reducer
         -> http request to https://ipinfo.io/json
@@ -63,13 +69,13 @@ main.js
                   -> fetchActiveIssues()
                 -> response.city DOES NOT exist
                   -> fetchLocationBy('address')
-                    -> see fetchLocationBy() call above
+                    -> see fetchLocationBy() call sequence above 
               -> parse response error
                 -> fetchLocationBy('address')
-                  -> see fetchLocationBy() call above
+                  -> see fetchLocationBy() call sequence above 
             -> response.status !== 200
               -> fetchLocationBy('address')
-                -> see fetchLocationBy() call above          
+                -> see fetchLocationBy() call sequence above 
       ELSE IF (state.address !== '' || state.geolocation !== '')
       -> fetchingLocation(data) reducer
         -> state = {fetchingLocation: data}
