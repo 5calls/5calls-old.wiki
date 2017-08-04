@@ -1,6 +1,7 @@
-```
+## Choo App Data Flow (as of 8/2/17) ##
 --------------------------------------------------------------------------------------------------
-Choo App Data Flow (as of 8/2/17)
+This page lays out the data flow and call sequence for selected use cases of the Choo version of the application.
+```
 --------------------------------------------------------------------------------------------------
 1. User navigates to home page
 --------------------------------------------------------------------------------------------------
