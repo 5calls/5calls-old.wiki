@@ -1,5 +1,6 @@
 ## [Home](/5calls/5calls/wiki/Home)
 ### [Product Development Process](/5calls/5calls/wiki/Product-Development-Process)
+### [React Application Architecture and UI State Management](/5calls/5calls/wiki/React-Application-Architecture-and-UI-State-Management)
 ### [Choo to React Port Planning](/5calls/5calls/wiki/React-Port-Planning)
 * [Legacy Choo Frontend Application Structure](/5calls/5calls/wiki/Legacy-Choo-Frontend-Application-Structure)
 * [Choo Call Sequence and Data Flow](/5calls/5calls/wiki/Choo-Data-Flow)
