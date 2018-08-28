@@ -7,6 +7,8 @@ To achieve these goals, we need your help.
 
 **What you get:** a chance to work on a large open source project with hundreds of thousands of users, and significant bragging rights.
 
+# To get started: [Visit our trello](https://trello.com/b/FfoMUnX2/5-calls-public-feature-board) to find potential projects, email [hello@5calls.org](mailto:hello@5calls.org) with details about who you are and what you'd like to work on. Or ask for a suggestion for where your talents could be best used.
+
 ## The platforms
 Our open source code is written for these platforms:
 
